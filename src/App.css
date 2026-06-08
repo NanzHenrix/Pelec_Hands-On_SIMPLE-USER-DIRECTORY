@@ -1,0 +1,43 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+  color: white;
+}
+
+.app {
+  text-align: center;
+  padding: 30px;
+}
+
+.title {
+  margin-bottom: 20px;
+}
+
+.status {
+  color: yellow;
+}
+
+.error {
+  color: red;
+}
+
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+}
+
+.card {
+  background: #1e293b;
+  padding: 15px;
+  width: 250px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+  transition: 0.2s ease;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
